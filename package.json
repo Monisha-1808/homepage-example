@@ -1,0 +1,12 @@
+{
+  "name": "homepg-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static homepage example with HTML, CSS, and JavaScript.",
+  "scripts": {
+    "dev": "npx lite-server --port=3000"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
